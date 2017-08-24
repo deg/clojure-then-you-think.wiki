@@ -8,15 +8,18 @@ A technique for developing libraries
 
 ## The problem
 
-The Clojure ecosystem strongly encourages us to write single-purpose libraries, rather
-than monolithic framemworks. This means that if you are working on a project of any real
-size, you should probably split sections off into their own libraries.
+The Clojure ecosystem strongly encourages us to write single-purpose
+libraries, rather than monolithic framemworks. This means that if you are
+working on a project of any real size, you should probably split sections
+off into their own libraries.
 
-Your main project will then depend on these new libraries. More precisely, it will
-depend on a particular version of each library.
+Your main project will then depend on these new libraries. More precisely,
+it will depend on a particular version of each library.
 
-If you are simultaneously coding your main project and one or more libraries, this can
-quickly get confusing.
+If you are simultaneously coding your main project and one or more
+libraries, this can quickly get difficult. It is hard to keep the right
+versions loaded together, especially if you are working in a REPL and 
+making continuous changes.
 
 ## The solution
 
@@ -97,6 +100,8 @@ like:
 ```
 :source-paths ["src" "checkouts/my-lib/src"]
 ```
+Now, you can make changes in both projects, and Figwheel will automatically
+pick up all the changes in real time.
 
 This technique is discussed in more detail [here][figwheel-checkouts-issue].
 
@@ -112,6 +117,13 @@ A few subtleties:
   I can see this being a problem, since the checkouts directory will not
   generally exist. On my manual deployments, I got a warning, though it
   seemed to be harmless.
+
+Some open issues:
+
+- There has been active work and discussion this year (2017) to make this
+  be more automated: See this [PR][figwheel-checkouts-pr].
+- This [blog post][McCrary-post] from a while back, discusses some related
+  issues.
 
 ## Exploring further
 
@@ -129,7 +141,9 @@ You can help expand this article if you can write about:
 [clojars]: https://clojars.org
 [figwheel]: https://github.com/bhauman/lein-figwheel
 [figwheel-checkouts-issue]: https://github.com/bhauman/lein-figwheel/issues/9
+[figwheel-checkouts-pr]: https://github.com/bhauman/lein-figwheel/pull/517
 [lein]: https://leiningen.org
 [maven]: http://search.maven.org
+[McCrary-post]: http://jakemccrary.com/blog/2015/03/24/advanced-leiningen-checkouts-configuring-what-ends-up-on-your-classpath/
 [semver]: http://semver.org
 
