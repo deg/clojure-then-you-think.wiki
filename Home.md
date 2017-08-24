@@ -1,1 +1,2 @@
-* [[Tips|Tips]] - Useful tips and techniques
+* [[Tips]] - Useful tips and techniques
+* [[Books]] - Listings and review of Clojure books
