@@ -20,12 +20,15 @@ quickly get confusing.
 
 ## The solution
 
-To make this work better, you can do a few things. Let's discuss [snapshot versions](#snapshot-versions), [lein install](#lein-install), and the [checkouts directory](#checkouts-directory).
+To make this work better, you can do a few things. Let's review
+[snapshot versions](#snapshot-versions) and [lein install](#lein-install),
+and then look at how to use the [checkouts directory](#checkouts-directory)
+feature in Clojure and ClojureScript projects.
  
 ### Snapshot versions
 
 Clojure libraries usually have version numbers consisting of three integer fields,
-separated by periods (`"3.0.47"`). Often, this numbering follows
+separated by periods (e.g., `"3.0.47"`). Often, this numbering follows
 [semantic versioning][semver] guidelines.
 
 Library versions can also be suffixed with the `"-SNAPSHOT"`,
@@ -45,13 +48,46 @@ must not depend on snapshot versions of any libraries.
 Normally, Leiningen finds dependencies online, downloading them from [Clojars] or
 [Maven]. But, if you are developing a library, you need to test it locally before you
 deploy. You can install a project directly into your computer's local cache with the
-command `lein install`.  You will then need to 
+command `lein install`.  
+
+If you are actively running your main project, you will then need to reload the
+dependency. _this needs to be explained, for the various tool chains_.
 
 ###Checkouts directory
 
+There is one solution that lets you work smoothly and simultaneously on your main
+and library project. This involves creating a project directory called `checkouts`.
 
+This technique is discussed in detail in the [checkout-dependencies][checkouts]
+section of the [Leiningen][lein] documentation, but it is pretty simple:
 
-#### ClojureScript
+- In your main project, create a directory `checkouts`
+- In checkouts, create a symbolic link to the root of your library project.
+- The library project must also be installed with the current version number.
+  (Again, this is explained in more detail in the Lein docs[checkouts] but the
+  basic idea is that the checkouts directory overrides where Lein looks for the
+  library files, but it does not subvert the full version search mechanism.
+
+Under Linux or Macintosh, this is just:
+```
+cd ~/my-project
+mkdir checkouts
+cd checkouts
+ln -s ~/my-lib my-lib
+cd ~/my-lib
+lein install
+```
+I don't know if this is possible under Windows. I just discovered that Windows
+now has [symlinks](https://www.google.com/search?q=windows+symbolic+link) with the
+`mklink` command, but I have never tried this.
+
+### ClojureScript
+
+_Finally, the real point of this essay!_
+
+The checkouts directory solution works nicely for pure Clojure projects. But, the
+picture gets more complicated for modern ClojureScript projects which usually
+include complex including [Figwheel] and [Cljsbuild].
 
 
 ## Exploring further
@@ -65,9 +101,9 @@ You can help expand this article if you can write about:
 - [[Are there other techniques for library authors?]]
 - [[Is Semantic Versioning the best solution for small, interacting, libraries?]]
 
-## References
-
+[checkouts]: https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md#checkout-dependencies
 [clojars]: https://clojars.org
+[figwheel]: https://github.com/bhauman/lein-figwheel
 [lein]: https://leiningen.org
 [maven]: http://search.maven.org
 [semver]: http://semver.org
