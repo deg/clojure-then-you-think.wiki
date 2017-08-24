@@ -6,4 +6,5 @@ One way to reduce Clojure's memory usage
 
 [[JVM|key:JVM]], [[Cider|key:Cider]]
 
-_coming soon_
+_coming soon. The key idea is to to set `_JAVA_OPTIONS` to include
+`-Xmx2g` in a way that is visible to all Clojure instances_
