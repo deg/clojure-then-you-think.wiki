@@ -85,9 +85,16 @@ Unfortunately, this does not quite work. When I start Emacs from my
 desktop, it does not read `.bashrc`. I could start emacs from a terminal
 shell. This works; but yuck, it's not my normal workflow.
 
-I found a smoother solution, using the Emacs library [exec-path-from-shell].
+I found a smoother solution, using the Emacs library [exec-path-from-shell]
+to read the shell environment.
 
 Install the package, and then:
+
+~/.bashrc
+```
+export _JAVA_OPTIONS="-Xmx2g"
+```
+~/.emacs.d/init.sh
 ```
 (exec-path-from-shell-copy-env "_JAVA_OPTIONS")
 (when (memq window-system '(mac ns x))
