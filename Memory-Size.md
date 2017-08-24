@@ -12,7 +12,7 @@ One way to reduce Clojure's memory usage
 
 ## The problem
 
-My development machine is well endowed, with a fast processor, SSD drive,
+My development machine is well endowed with a fast processor, SSD drive,
 and 32GB of RAM. Nonetheless, it would sometimes grind to a halt when I 
 worked on a ClojureScript project.
 
@@ -101,7 +101,13 @@ export _JAVA_OPTIONS="-Xmx2g"
   (exec-path-from-shell-initialize))
 ```
 
+There are other, similar, solutions. See a recent
+discussion on the slack channels. Read starting from
+"My machine gets extremely slow" on [this page](slack archive] of the
+archives.
+
 [exec-path-from-shell]: https://github.com/purcell/exec-path-from-shell
+[slack-archive]: https://clojurians-log.clojureverse.org/clojure/2017-08-17.html
 
 
 
