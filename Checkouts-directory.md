@@ -78,17 +78,40 @@ cd ~/my-lib
 lein install
 ```
 I don't know if this is possible under Windows. I just discovered that Windows
-now has [symlinks](https://www.google.com/search?q=windows+symbolic+link) with the
-`mklink` command, but I have never tried this.
+now has [symlinks](https://www.google.com/search?q=windows+symbolic+link) with
+the `mklink` command, but I have never tried this.
 
 ### ClojureScript
 
 _Finally, the real point of this essay!_
 
-The checkouts directory solution works nicely for pure Clojure projects. But, the
-picture gets more complicated for modern ClojureScript projects which usually
-include complex including [Figwheel] and [Cljsbuild].
+The checkouts directory solution works nicely for pure Clojure projects. But,
+the picture gets more complicated for modern ClojureScript projects which
+usually include complex tooling including [Figwheel] and [Cljsbuild].
 
+The quick answer is that you can make it work with small changes to your main
+project's `project.clj`.  Search for `:source-paths` and add in a reference
+to the library link in `checkouts`.  So, for example, you should get something
+like:
+
+```
+:source-paths ["src" "checkouts/my-lib/src"]
+```
+
+This technique is discussed in more detail [here][figwheel-checkouts-issue].
+
+A few subtleties:
+
+- This is definitely needed for the `:source-paths` inside
+  `{,,, :cljsbuild {:builds [{:id "dev" :source-paths ...}]}}`. Maybe for
+  your other builds too, if you need to actively test them locally.
+- In my projects, I've also done this for the top-level `:source-paths`. I
+  don't remember why I did this. It might not be needed.
+- I've only started using this recently, and have not yet automated
+  deployment of my projects using this.
+  I can see this being a problem, since the checkouts directory will not
+  generally exist. On my manual deployments, I got a warning, though it
+  seemed to be harmless.
 
 ## Exploring further
 
@@ -102,8 +125,10 @@ You can help expand this article if you can write about:
 - [[Is Semantic Versioning the best solution for small, interacting, libraries?]]
 
 [checkouts]: https://github.com/technomancy/leiningen/blob/master/doc/TUTORIAL.md#checkout-dependencies
+[cljsbuild]: https://github.com/emezeske/lein-cljsbuild
 [clojars]: https://clojars.org
 [figwheel]: https://github.com/bhauman/lein-figwheel
+[figwheel-checkouts-issue]: https://github.com/bhauman/lein-figwheel/issues/9
 [lein]: https://leiningen.org
 [maven]: http://search.maven.org
 [semver]: http://semver.org
