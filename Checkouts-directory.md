@@ -6,6 +6,11 @@ A technique for developing libraries
 
 [[Development|key:development]], [[Libraries|key:libraries]], [[Leiningen|key:leiningen]]
 
+## tl;dr
+
+A `checkouts` directory is a great tool for simultaneous development of
+multiple projects.
+
 ## The problem
 
 The Clojure ecosystem strongly encourages us to write single-purpose
