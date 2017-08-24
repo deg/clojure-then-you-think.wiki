@@ -20,9 +20,9 @@ quickly get confusing.
 
 ## The solution
 
-To make this work better, you can do a few things. Let's discuss [snapshot versions](#Snapshot_versions), [lein install](#Lein_install), and the [checkouts directory](#Checkouts_directory).
+To make this work better, you can do a few things. Let's discuss [snapshot versions](#Snapshot-versions), [lein install](#Lein-install), and the [checkouts directory](#Checkouts-directory).
  
-###Snapshot versions
+### Snapshot versions
 
 Clojure libraries usually have version numbers consisting of three integer fields,
 separated by periods (`"3.0.47"`). Often, this numbering follows
@@ -40,7 +40,7 @@ may point to a completely different version tomorrow, or next year. Any version 
 project that needs to remain unchanged (whether for deployment or repeatable testing)
 must not depend on snapshot versions of any libraries.
 
-###Lein install
+### Lein install
 
 Normally, Leiningen finds dependencies online, downloading them from [Clojars] or
 [Maven]. But, if you are developing a library, you need to test it locally before you
