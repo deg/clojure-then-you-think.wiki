@@ -20,7 +20,7 @@ quickly get confusing.
 
 ## The solution
 
-To make this work better, you can do a few things. Let's discuss [snapshot versions](#Snapshot-versions), [lein install](#Lein-install), and the [checkouts directory](#Checkouts-directory).
+To make this work better, you can do a few things. Let's discuss [snapshot versions](#snapshot-versions), [lein install](#lein-install), and the [checkouts directory](#checkouts-directory).
  
 ### Snapshot versions
 
