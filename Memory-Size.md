@@ -103,7 +103,7 @@ export _JAVA_OPTIONS="-Xmx2g"
 
 There are other, similar, solutions. See a recent
 discussion on the slack channels. Read starting from
-"My machine gets extremely slow" on [this page][slack archive] of the
+"My machine gets extremely slow" on [this page][slack-archive] of the
 archives.
 
 [exec-path-from-shell]: https://github.com/purcell/exec-path-from-shell
