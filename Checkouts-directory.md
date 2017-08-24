@@ -20,9 +20,9 @@ quickly get confusing.
 
 ## The solution
 
-To make this work better, you can do a few things:
+To make this work better, you can do a few things. Let's discuss [snapshot versions](###Snapshot_versions), lein install, and the checkouts directory.
  
-### Snapshot version
+### Snapshot versions
 
 Clojure libraries usually have version numbers consisting of three integer fields,
 separated by periods (`"3.0.47"`). Often, this numbering follows
