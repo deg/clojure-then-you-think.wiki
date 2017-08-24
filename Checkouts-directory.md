@@ -36,10 +36,10 @@ separated by periods (e.g., `"3.0.47"`). Often, this numbering follows
 
 Library versions can also be suffixed with the `"-SNAPSHOT"`,
 e.g. `"3.0.48-SNAPSHOT"`. This has a special meaning to [Leiningen](lein) and the other
-build tools: It says that this version is still changinge. If your project depends on a
+build tools: It says that this version is still changing. If your project depends on a
 snapshot version of a library, Leiningen will check for new versions daily.
 
-For loosely-coupled or slowly-changing libraries, this is often a sufficient solution.
+For loosely coupled or slowly changing libraries, this is often a sufficient solution.
 
 _Important note:_ Snapshot dependencies are intrinsically unstable. A library snapshot
 may point to a completely different version tomorrow, or next year. Any version of your
@@ -56,20 +56,20 @@ command `lein install`.
 If you are actively running your main project, you will then need to reload the
 dependency. _this needs to be explained, for the various tool chains_.
 
-###Checkouts directory
+### Checkouts directory
 
 There is one solution that lets you work smoothly and simultaneously on your main
 and library project. This involves creating a project directory called `checkouts`.
 
 This technique is discussed in detail in the [checkout-dependencies][checkouts]
-section of the [Leiningen][lein] documentation, but it is pretty simple:
+section of the [Leiningen][lein] documentation, and is pretty simple:
 
 - In your main project, create a directory `checkouts`
-- In checkouts, create a symbolic link to the root of your library project.
+- In `checkouts`, create a symbolic link to the root of your library project.
 - The library project must also be installed with the current version number.
-  (Again, this is explained in more detail in the Lein docs[checkouts] but the
+  (Again, this is explained in more detail in the [Lein docs][checkouts]. The
   basic idea is that the checkouts directory overrides where Lein looks for the
-  library files, but it does not subvert the full version search mechanism.
+  library files, but it does not subvert the full version search mechanism).
 
 Under Linux or Macintosh, this is just:
 ```
@@ -108,7 +108,7 @@ This technique is discussed in more detail [here][figwheel-checkouts-issue].
 A few subtleties:
 
 - This is definitely needed for the `:source-paths` inside
-  `{,,, :cljsbuild {:builds [{:id "dev" :source-paths ...}]}}`. Maybe for
+  `{:cljsbuild {:builds [{:id "dev" :source-paths ...}]}}`. Maybe in
   your other builds too, if you need to actively test them locally.
 - In my projects, I've also done this for the top-level `:source-paths`. I
   don't remember why I did this. It might not be needed.
