@@ -89,6 +89,10 @@ I don't know if this is possible under Windows. I just discovered that Windows
 now has [symlinks](https://www.google.com/search?q=windows+symbolic+link) with
 the `mklink` command, but I have never tried this.
 
+Later: I just discovered
+[lein-checkouts](https://github.com/timvisher/lein-checkout).
+I've not yet tried it, but this looks like it should make it _much_ easier to work with checkouts.
+
 ### ClojureScript
 
 _Finally, the real point of this essay!_
