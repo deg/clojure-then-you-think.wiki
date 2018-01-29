@@ -84,9 +84,15 @@ It looks like Genymotion can be installed without first installing Android Studi
 
 # React Native
 
+## Expo
+
 ## React Native libraries
 
 # ClojureScript libraries and tools.
 
 # Resources and examples
+
+# Caveats
+
+- VM does not work (at least with Gerymotion)
 
