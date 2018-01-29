@@ -1,5 +1,4 @@
-## Table of Contents
-Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
+## Table of Contents <sub><sup><sub>Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)</sub></sup><sub>
 
    * [Introduction](#introduction)
       * [My perspective](#my-perspective)
