@@ -48,7 +48,7 @@ The iOS simulator runs only on Apple computers. (I have seen rumors of technique
 
 #### Android
 
-I know of two emulators for Android. I believe that both run on all three significant development platforms (Windows, Mac, and Linux).
+I know of two emulators for Android. Both run on all three significant development platforms (Windows, Mac, and Linux).
 
 ##### Android Studio
 
