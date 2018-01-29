@@ -1,21 +1,24 @@
 ## Table of Contents
 Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 
-* [Introduction](#introduction)
-   * [My perspective](#my-perspective)
-* [The tooling hierarchy](#the-tooling-hierarchy)
-* [Platforms](#platforms)
-   * [Hardware](#hardware)
-      * [Android](#android)
-      * [iOS](#ios)
-   * [Software emulators/simulators](#software-emulatorssimulators)
-      * [iOS](#ios-1)
-      * [Android](#android-1)
-         * [Android Studio](#android-studio)
-         * [Genymotion](#genymotion)
-* [Resources](#resources)
-
-
+   * [Introduction](#introduction)
+      * [My perspective](#my-perspective)
+   * [The tooling hierarchy](#the-tooling-hierarchy)
+   * [Platforms](#platforms)
+      * [Hardware](#hardware)
+         * [Android](#android)
+         * [iOS](#ios)
+      * [Software emulators/simulators](#software-emulatorssimulators)
+         * [iOS](#ios-1)
+         * [Android](#android-1)
+            * [Android Studio](#android-studio)
+            * [Genymotion](#genymotion)
+   * [JavaScript tools](#javascript-tools)
+   * [React](#react)
+   * [React Native](#react-native)
+      * [React Native libraries](#react-native-libraries)
+   * [ClojureScript libraries and tools.](#clojurescript-libraries-and-tools)
+   * [Resources and examples](#resources-and-examples)
 
 # Introduction
 
