@@ -25,6 +25,8 @@ Facebook's [React Native](https://facebook.github.io/react-native/) offers a pow
 
 Several fantastic libraries and tools have been written that make it straightforward to create React Native apps in ClojureScript. However, when I started down this path, I discovered that the documentation is still fragmented and the tool chains are still evolved. This article is a work in progress; an attempt to capture what I've learned so far.
 
+It is almost, but not quite, a tutorial on how to setup a development environment for this. Since the ground is still shifting, and I'm still learning, this is just the next best thing -- a description of the tools and links to other documents that explain each area.
+
 ## My perspective
 
 - My main computer is a Linux desktop, and my mobile devices are mostly Android. I won't totally ignore the Mac/iOS side of things, but they won't be my focus. (I will happily accept extensions and corrections to this article that address that important space).
@@ -33,9 +35,9 @@ Several fantastic libraries and tools have been written that make it straightfor
 
 # The tooling hierarchy
 
-ClojureScript React Native development relies on a hierarchy of tools. Few developers are fluent users of all these tools. You don't require deep knowledge of most of them, but you do need to know what exists, how it can help you, and what bear-traps may catch you. To develop successfully, you will need some knowledge of the mobile platforms and development environments, of JavaScript tools, of React and React Native, of React Native libraries, and of ClojureScript libraries and tools.
+ClojureScript React Native development relies on a hierarchy of tools. Few developers are fluent users of all these tools. You don't require deep knowledge of most of them, but you do need to know what exists, how it can help you, and what bear-traps may catch you. To develop successfully, you will need some knowledge of the mobile platforms and development environments, of JavaScript tools, of React and React Native, of React Native libraries, and of ClojureScript libraries and tools. I'll discuss each of these below.
 
-My background is mostly Clojure and ClojureScript with a bit of JavaScript. I last touched Android dev way back in the stone ages of Android 1.5, nearly a decade ago. This article capture my attempt to catch up, starting in 2018.
+My background is mostly Clojure and ClojureScript with a bit of JavaScript. I last touched Android development back in the stone ages of Android 1.5, nearly a decade ago. This article captures my attempt to catch up in 2018, and will probably highlight the gaps in my knowledge.  _Comments and corrections are invited!_
 
 # Platforms
 
@@ -90,6 +92,8 @@ It looks like Genymotion can be installed without first installing Android Studi
 # ClojureScript libraries and tools.
 
 # Resources and examples
+- [cljsrn slack channel](https://clojurians.slack.com/messages/C0E1SN0NM/)
+- [cljsrn.org](http://cljsrn.org) is a compilation of resources for React Native in CLJS. Parts of are a bit dated, but the authors are doing a good job of keeping it up to date.
 
 # Caveats
 
