@@ -1,40 +1,55 @@
-# React Native tools
+## Table of Contents
+Created by [gh-md-toc](https://github.com/ekalinin/github-markdown-toc)
 
-How to create mobile apps in ClojureScript.
+* [Introduction](#introduction)
+   * [My perspective](#my-perspective)
+* [The tooling hierarchy](#the-tooling-hierarchy)
+* [Platforms](#platforms)
+   * [Hardware](#hardware)
+      * [Android](#android)
+      * [iOS](#ios)
+   * [Software emulators/simulators](#software-emulatorssimulators)
+      * [iOS](#ios-1)
+      * [Android](#android-1)
+         * [Android Studio](#android-studio)
+         * [Genymotion](#genymotion)
+* [Resources](#resources)
 
-## Introduction
+
+
+# Introduction
 
 Facebook's [React Native](https://facebook.github.io/react-native/) offers a powerful methodology for creating mobile applications. It combines the JavaScript ecosystem, access to most of the native APIs of Android and Apple's iOS, and a react framework that is well-suited for ClojureScript development.
 
 Several fantastic libraries and tools have been written that make it straightforward to create React Native apps in ClojureScript. However, when I started down this path, I discovered that the documentation is still fragmented and the tool chains are still evolved. This article is a work in progress; an attempt to capture what I've learned so far.
 
-### My perspective
+## My perspective
 
 - My main computer is a Linux desktop, and my mobile devices are mostly Android. I won't totally ignore the Mac/iOS side of things, but they won't be my focus. (I will happily accept extensions and corrections to this article that address that important space).
 
 - Before React Native, there had been several other attempts to create Clojure/ClojureScript toolchains for Android and iOS. I don't know enough about them. My perspective will be React Native, from a perspective of early 2018.
 
-## The tooling hierarchy
+# The tooling hierarchy
 
 ClojureScript React Native development relies on a hierarchy of tools. Few developers are fluent users of all these tools. You don't require deep knowledge of most of them, but you do need to know what exists, how it can help you, and what bear-traps may catch you. To develop successfully, you will need some knowledge of the mobile platforms and development environments, of JavaScript tools, of React and React Native, of React Native libraries, and of ClojureScript libraries and tools.
 
 My background is mostly Clojure and ClojureScript with a bit of JavaScript. I last touched Android dev way back in the stone ages of Android 1.5, nearly a decade ago. This article capture my attempt to catch up, starting in 2018.
 
-## Platforms
+# Platforms
 
-### Hardware
+## Hardware
 
-#### Android
+### Android
 
 [Android](https://www.android.com) is an open-source platform owned by Google. It powers most current mobile phones and tablets, including devices by Samsung, HTC, Huawei, OnePlus, Xaiomi, and [many others](https://www.appbrain.com/stats/top-manufacturers). 
 
 Google releases new versions of Android roughly annually, with each version given a version number and a whimsical alphabetic name based on a snack food. The current version is 8.x (Oreo). Earlier versions remain [widely used](https://en.wikipedia.org/wiki/Android_version_history) for several years after release.
 
-#### iOS
+### iOS
 
 iOS is Apple's mobile operating system for iPhones and iPads.
 
-### Software emulators/simulators
+## Software emulators/simulators
 
 Android development use emulators; iOS uses simulators. The difference is mostly just semantic, but there are some [key differences](https://stackoverflow.com/questions/4544588/difference-between-iphone-simulator-and-android-emulator). At the risk of offending some purists, I will mostly use the term emulator in this article.
 
@@ -42,23 +57,33 @@ When you are developing a CLJS React Native app, you can test on either the mobi
 
 However, hardware development/testing is more cumbersome, and sometimes slower, than emulators. So, most of the time, you will first deploy to an emulator running on your development machine.
 
-#### iOS
+### iOS
 
 The iOS simulator runs only on Apple computers. (I have seen rumors of techniques that allow some degree of emulation on Windows or Linux computers, but I don't know enough to say if this path is useful). It is probably impractical to develop for iOS on a Linux or Windows machine.
 
-#### Android
+### Android
 
 I know of two emulators for Android. Both run on all three significant development platforms (Windows, Mac, and Linux).
 
-##### Android Studio
+#### Android Studio
 
 [Android Studio](https://developer.android.com/studio/index.html) is Google's official development tool. It bundles the Studio itself (an IDE built on IntelliJ), the SDKs for each Android version, and a set of Android emulators.
 
-##### Genymotion
+#### Genymotion
 
 [Genymotion Desktop](https://www.genymotion.com) is a commercial replacement for Google's emulators. It is free [only](https://www.genymotion.com/pricing-and-licensing/) for personal use. I am currently using the free tier while I play and explore. I have not used Google's recent tools, so I don't know exactly what advantages are offered by Genymotion. They don't have a comparison sheet, but did direct me to these lists of [highlights](https://www.genymotion.com/desktop/) and [features](https://docs.genymotion.com/Content/03_Virtual_Devices/Virtual_Devices.htm).
 
 It looks like Genymotion can be installed without first installing Android Studio. However, I installed Android Studio first. This required some minor fixups when I installed Expo (see below).
 
-## Resources
+# JavaScript tools
+
+# React
+
+# React Native
+
+## React Native libraries
+
+# ClojureScript libraries and tools.
+
+# Resources and examples
 
