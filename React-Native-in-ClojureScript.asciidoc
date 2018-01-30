@@ -127,6 +127,10 @@ It looks like Genymotion can be installed without first installing
 Android Studio. However, I installed Android Studio first. This required
 some minor fixups when I installed Expo (see below).
 
+====== Genymotion tips
+- To bring up the developer menu: shake the device or type C-m on the Android emulator or Cmd-d on the iOS simulator. 
+- If you are running with Figwheel, then you probably want to disable `Live Reload` and `Hot Reloading` from the developer menu.  CAUTION: :warning: This tip appears in multiple tutorials and is almost certainly correct. But, I've seen situations where turning them off seems to prevent some updates. I'm not sure about this.
+
 == JavaScript tools
 
 
@@ -180,10 +184,28 @@ Expo augments React Native with support for systems devices such as the camera, 
 
 I don't know if Expo will continue to do everything I need in the future, but it definitely eased my entry into CLJS React Native development.
 
+Installation: 
+
+Expo offers both a GUI (called the XDE) and a command line (CLI) experience. I'm using CLI.
+
+With an app created with Expo-cljs-template (see below), my development-time tooling is simple. I open two terminal shells and invoke `lein figwheel` and `exp start --android`
+
+NOTE: I did not find it very easy to find the instructions for installing the CLI (`exp`). They are at the very end of Expo's instructions for https://docs.expo.io/versions/latest/guides/genymotion.html[Genymotion integration], where they discuss ensuring that both tools use the same version of adb.  In short, run `npm install -g exp`. Then (for the adb issue) run `exp path` to save your path for the XDE.
+
 ==== Expo resources
 
-* Source: https://github.com/expo/expo
-* Slack channel: https://expo-developers.slack.com
+* https://docs.expo.io/versions/latest/index.html[Documentation].
+* https://docs.expo.io/versions/latest/introduction/installation.html[Installation instructions].
+* https://expo-developers.slack.com[Slack channel].
+* https://github.com/expo/expo[Source].
+
+==== Side note: ADB and Node.js problems
+I had some teething problems when I started, mostly due to working on a machine where I had installed a much earlier version of node.js and of Android Studio a long time ago. Mostly, the problems involved permissions, presumably because I had `sudo`'d the old installation of node.js.  This made it difficult to install the CLI version of Expo. This, in turn, made it difficult to prevent adb version clashes between Android Studio and node.js. Fixing the problems required some node.js-fu that I lacked. So, including some links here, in the hope that it will help the next person stuck with this problem:
+
+* https://forums.expo.io/t/install-failed-npm-expo-ngrok-error/6569[my call for help]
+* Related issues discussed https://github.com/expo/expo/issues/180[here], https://stackoverflow.com/questions/43653494/open-android-device-in-genymotion-from-expo-xde-gives-error[here], and https://stackoverflow.com/questions/35959350/react-native-android-genymotion-adb-server-didnt-ack[here].
+
+
 
 === React Native libraries
 
