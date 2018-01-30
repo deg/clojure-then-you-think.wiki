@@ -89,23 +89,23 @@ It looks like Genymotion can be installed without first installing Android Studi
 
 [node.js](https://nodejs.org/) is a JavaScript runtime platform that runs directly on computers, rather than in a browser. It has evolved into a rich ecosystem with thousands of libraries and many development tools.
 
-In our context, it is important as the platform that hosts most of the development tools we will need.
+It is important for us as the platform that hosts most of the development tools we will need.
 
 ## npm
 
-[npm](https://www.npmjs.com) is the primary package manager for node.js
+[npm](https://www.npmjs.com) is the primary package manager for node.js.
 
 ## Yarn
 
-[Yarn](https://yarnpkg.com/en/) is a relatively new package manager and competitor to npm. [This](https://code.facebook.com/posts/1840075619545360) is a good early article explaining the rationale for Yarn.
+[Yarn](https://yarnpkg.com/en/) is a relatively new package manager and competitor to npm, which shares its backend of libraries. This early [article](https://code.facebook.com/posts/1840075619545360) explains the rationale for it.
 
-Yarn is claimed to be superior to npm, but probably not in ways that really matter for the small-scale ways it will be used in my ClojureScript tool chain. The more important issue is that some tutorials will suggest using npm, while others will suggest yarn. As we bring together a set of disparate tools, just be aware that npm and yarn both do about the same thing, and may occasionally step on each other's toes.
+Yarn is claimed to be superior to npm, but probably not in ways that really matter for the small-scale ways it will be used in my ClojureScript tool chain. The more important issue is that some relevant tutorials suggest using npm, while others use Yarn. As we bring together a set of disparate tools, just be aware that npm and yarn both do about the same thing, and may occasionally step on each other's toes.
 
-_I'm handwaving here. I don't really understand the pros and cons of npm and yarn.  One discussion is at 
-
-
+_I'm handwaving here. I don't really understand the pros and cons of npm and yarn._
 
 # React
+
+[React](https://reactjs.org) is a JavaScript library for building user interface components. It is the base for React Native, and also for much current ClojureScript development. ClojureScript libraries [reagent](https://github.com/reagent-project/reagent), [re-frame](https://github.com/Day8/re-frame), [Om next](https://github.com/omcljs/om), [Rum](https://github.com/tonsky/rum), and others are all based on it. If you have not already drunk the React kool-aid, this article is probably not relevant for you.
 
 # React Native
 
