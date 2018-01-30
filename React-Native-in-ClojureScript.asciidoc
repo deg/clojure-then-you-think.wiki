@@ -358,3 +358,4 @@ good job of keeping it up to date.
   ** Tienson Qins's https://medium.com/@tiensonqin/why-exponent-on-react-native-especially-for-clojurescript-9bb1417c0c65[Why Exponent on React Native, especially for Clojurescript] post from November 2016.
   ** Frankie Sardo's https://juxt.pro/blog/posts/native.html[Writing ClojureScript Native Apps is Easy] post from April 
 2017.
+  ** A large project, https://github.com/status-im/status-react[status-im] that uses React Native in ClojureScript
