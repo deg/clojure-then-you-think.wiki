@@ -43,7 +43,7 @@ Comments and corrections are invited. I would be thrilled to flesh out this arti
 
 ClojureScript React Native development relies on a hierarchy of tools. Few developers are fluent users of all these tools. You don't require deep knowledge of most of them, but you do need to know what exists, how it can help you, and what bear-traps may catch you. To develop successfully, you will need some knowledge of the mobile platforms and development environments, of JavaScript tools, of React and React Native, of React Native libraries, and of ClojureScript libraries and tools. I'll discuss each of these below.
 
-# Platforms
+# Mobile platforms
 
 ## Hardware
 
@@ -85,11 +85,23 @@ It looks like Genymotion can be installed without first installing Android Studi
 
 # JavaScript tools
 
-## Node
+## Node.js
 
-## NPM
+[node.js](https://nodejs.org/) is a JavaScript runtime platform that runs directly on computers, rather than in a browser. It has evolved into a rich ecosystem with thousands of libraries and many development tools.
+
+In our context, it is important as the platform that hosts most of the development tools we will need.
+
+## npm
+
+[npm](https://www.npmjs.com) is the primary package manager for node.js
 
 ## Yarn
+
+[Yarn](https://yarnpkg.com/en/) is a relatively new package manager and competitor to npm. [This](https://code.facebook.com/posts/1840075619545360) is a good early article explaining the rationale for Yarn.
+
+Yarn is claimed to be superior to npm, but probably not in ways that really matter for the small-scale ways it will be used in my ClojureScript tool chain. The more important issue is that some tutorials will suggest using npm, while others will suggest yarn. As we bring together a set of disparate tools, just be aware that npm and yarn both do about the same thing, and may occasionally step on each other's toes.
+
+_I'm handwaving here. I don't really understand the pros and cons of npm and yarn.  One discussion is at 
 
 
 
