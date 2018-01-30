@@ -188,9 +188,11 @@ Installation:
 
 Expo offers both a GUI (called the XDE) and a command line (CLI) experience. I'm using CLI.
 
+NOTE: I did not find it very easy to find the instructions for installing the CLI (`exp`). They are at the very end of Expo's instructions for https://docs.expo.io/versions/latest/guides/genymotion.html[Genymotion integration], where they discuss ensuring that both tools use the same version of adb.  In short, run `npm install -g exp`. Then (for the adb issue) run `exp path` to save your path for the XDE.
+
 With an app created with Expo-cljs-template (see below), my development-time tooling is simple. I open two terminal shells and invoke `lein figwheel` and `exp start --android`
 
-NOTE: I did not find it very easy to find the instructions for installing the CLI (`exp`). They are at the very end of Expo's instructions for https://docs.expo.io/versions/latest/guides/genymotion.html[Genymotion integration], where they discuss ensuring that both tools use the same version of adb.  In short, run `npm install -g exp`. Then (for the adb issue) run `exp path` to save your path for the XDE.
+TIP: You will probably need to change one of Expo's settings. In your projects `.expo/settings.json`, change "hostType" to "lan".
 
 ==== Expo resources
 
@@ -214,6 +216,8 @@ I had some teething problems when I started, mostly due to working on a machine 
 https://nativebase.io[NativeBase] offers a starter set of React Native UI components for Android and iOS. It comes with extensive https://docs.nativebase.io[documentation].
 
 It includes most of the basic components needed to build an webpage-like app, including layout (headers, footers, animation, swipers,  cards, tabs, drawers, etc.); basic controls (buttons, checkboxes, lists, icons, textboxes, text input, etc.); and many others.
+
+(This https://github.com/search?l=Clojure&q=require+native-base&type=Code&utf8=✓code[GitHub search] finds several projects that use NativeBase in ClojureScript).
 
 CAUTION: :warning: This was the first (and, so far, only) library that I installed into my app. I'm still not certain of the process. The following documents everything I did, starting with creating a new project. Many of the steps were certainly extraneous; I will clean this up after I install some more libraries.
 
@@ -347,6 +351,12 @@ Note: I see no reason not to use this template. But, if want a more bare bones a
 * http://cljsrn.org[cljsrn.org] is a compilation of resources for React
 Native in CLJS. Parts of are a bit dated, but the authors are doing a
 good job of keeping it up to date.
+* Useful and/or interesting articles:
+  ** Vikor Eriksson's https://www.youtube.com/watch?v=6IYm34nDL64[Native Mobile Apps with ClojureScript] video from Clojutre 2016 (Sept 2016).
+  ** Tienson Qins's https://medium.com/@tiensonqin/why-exponent-on-react-native-especially-for-clojurescript-9bb1417c0c65[Why Exponent on React Native, especially for Clojurescript] post from November 2016.
+  ** Frankie Sardo's https://juxt.pro/blog/posts/native.html[Writing ClojureScript Native Apps is Easy] post from April 
+2017.
+
 
 == Caveats
 
