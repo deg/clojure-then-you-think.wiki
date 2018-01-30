@@ -29,15 +29,19 @@ It is almost, but not quite, a tutorial on how to setup a development environmen
 
 ## My perspective
 
-- My main computer is a Linux desktop, and my mobile devices are mostly Android. I won't totally ignore the Mac/iOS side of things, but they won't be my focus. (I will happily accept extensions and corrections to this article that address that important space).
+- My main computer is a Linux desktop, and my mobile devices are mostly Android.
+- I code mostly in Clojure/ClojureScript and my current preferred ClojureScript tooling is re-frame. I've done a bit of pure JavaScript work recently, but not enough to be familiar with the constant growth of new and improved tools.
+- I last touched Android development back in the stone ages of Android 1.5, nearly a decade ago.
+- I am aware of earlier attempts to create Clojure/ClojureScript toolchains for Android and iOS, but I don't know enough about them to say anything useful.
 
-- Before React Native, there had been several other attempts to create Clojure/ClojureScript toolchains for Android and iOS. I don't know enough about them. My perspective will be React Native, from a perspective of early 2018.
+I won't totally ignore the Mac/iOS side of things, or Om and other popular CLJS tools, but they won't be my focus. Mostly, I'll be looking at the tools I needed to learn in order to do a competent job of creating a re-frame ClojureScript React Native application in 2018.
+
+Comments and corrections are invited. I would be thrilled to flesh out this article with more information.
+
 
 # The tooling hierarchy
 
 ClojureScript React Native development relies on a hierarchy of tools. Few developers are fluent users of all these tools. You don't require deep knowledge of most of them, but you do need to know what exists, how it can help you, and what bear-traps may catch you. To develop successfully, you will need some knowledge of the mobile platforms and development environments, of JavaScript tools, of React and React Native, of React Native libraries, and of ClojureScript libraries and tools. I'll discuss each of these below.
-
-My background is mostly Clojure and ClojureScript with a bit of JavaScript. I last touched Android development back in the stone ages of Android 1.5, nearly a decade ago. This article captures my attempt to catch up in 2018, and will probably highlight the gaps in my knowledge.  _Comments and corrections are invited!_
 
 # Platforms
 
@@ -90,6 +94,14 @@ It looks like Genymotion can be installed without first installing Android Studi
 ## React Native libraries
 
 # ClojureScript libraries and tools.
+
+Most ClojureScript developers of React Native applications start from one of two popular templates: Re-Natal or Expo-cljs-template.
+
+## Re-Natal
+
+[Re-Natal](https://github.com/drapanjanas/re-natal) is a command-line utility that automates setting up a CLJS React Native app with Reagent + re-frame, Om.Next or Rum. Gadfly (Mathew Jaoudi) has written an brilliant [introduction](https://gadfly361.github.io/gadfly-blog/posts-output/2016-11-13-clean-install-of-ubuntu-to-re-natal/) to re-natal, with step-by-step installation instructions for Ubuntu Linux. This guide is now more than a year old, and perhaps slightly dated.
+
+## 
 
 # Resources and examples
 - [cljsrn slack channel](https://clojurians.slack.com/messages/C0E1SN0NM/)
