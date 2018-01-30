@@ -104,6 +104,11 @@ probably impractical to develop for iOS on a Linux or Windows machine.
 I know of two emulators for Android. Both run on all three significant
 development platforms (Windows, Mac, and Linux).
 
+NOTE: Neither of these emulators will run in a virtual machine.
+
+* Genymotion will not run at all.
+* (untested) Android Studio can be https://stackoverflow.com/questions/31243532/android-studio-running-on-vmware-virtual-machine-kvm-is-not-installed[made to run] but will be painfully slow.
+
 ===== Android Studio
 
 https://developer.android.com/studio/index.html[Android Studio] is
@@ -356,8 +361,3 @@ good job of keeping it up to date.
   ** Tienson Qins's https://medium.com/@tiensonqin/why-exponent-on-react-native-especially-for-clojurescript-9bb1417c0c65[Why Exponent on React Native, especially for Clojurescript] post from November 2016.
   ** Frankie Sardo's https://juxt.pro/blog/posts/native.html[Writing ClojureScript Native Apps is Easy] post from April 
 2017.
-
-
-== Caveats
-
-* VM does not work (at least with Gerymotion)
