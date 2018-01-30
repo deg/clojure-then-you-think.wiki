@@ -157,7 +157,7 @@ tutorials suggest using npm, while others use Yarn. As we bring together
 a set of disparate tools, just be aware that npm and yarn both do about
 the same thing, and may occasionally step on each other's toes.
 
-CAUTION: I'm handwaving here. I don't really understand the pros and cons of npm
+CAUTION: :warning: I'm handwaving here. I don't really understand the pros and cons of npm
 and yarn.
 
 == React
@@ -193,7 +193,7 @@ https://nativebase.io[NativeBase] offers a starter set of React Native UI compon
 
 It includes most of the basic components needed to build an webpage-like app, including layout (headers, footers, animation, swipers,  cards, tabs, drawers, etc.); basic controls (buttons, checkboxes, lists, icons, textboxes, text input, etc.); and many others.
 
-CAUTION: This was the first (and, so far, only) library that I installed into my app. I'm still not certain of the process. The following documents everything I did, starting with creating a new project. Many of the steps were certainly extraneous; I will clean this up after I install some more libraries.
+CAUTION: :warning: This was the first (and, so far, only) library that I installed into my app. I'm still not certain of the process. The following documents everything I did, starting with creating a new project. Many of the steps were certainly extraneous; I will clean this up after I install some more libraries.
 
 - Created a new project, with `lein new expo-cljs-template my-project` (see below)
 - Ran the project to ensure all was copacetic. (Started two terminal session. In one: `lein figwheel`; in the other: `exp start --android`
@@ -228,9 +228,62 @@ CAUTION: This was the first (and, so far, only) library that I installed into my
   │ }                                                                                                                    │
   │                                                                                                                      │
   │ Head over to the docs (http://docs.nativebase.io/CUSTOMIZE.html#Customize) for detailed information on customization |
+----
 - `exp start --android` works, and I can use native-base components
+- Add needed boilerplate to ClojureScript code:
+----
+;;; Register library
+(def native-base (js/require "native-base"))
 
- 
+;;; Support code (not specific to this library)
+(ns ,,,
+  (:require ,,,
+            [oops.core :as oops]
+            [reagent.core :as r]))
+
+(defn adapt-class [class]
+  (when class
+    (r/adapt-react-class class)))
+
+(defn get-class [module name]
+  (adapt-class (oops/oget+ module name)))
+
+;;; Define some components
+(def Body      (get-class native-base "Body"))
+(def Button    (get-class native-base "Button"))
+(def Container (get-class native-base "Container"))
+(def Content   (get-class native-base "Content"))
+(def Footer    (get-class native-base "Footer"))
+(def FooterTab (get-class native-base "FooterTab"))
+(def Form      (get-class native-base "Form"))
+(def Header    (get-class native-base "Header"))
+(def Icon      (get-class native-base "Icon"))
+(def Input     (get-class native-base "Input"))
+(def Item      (get-class native-base "Item"))
+(def Label     (get-class native-base "Label"))
+(def ListNB    (get-class native-base "List"))     ;; (avoid name clash)
+(def ListItem  (get-class native-base "ListItem"))
+(def Left      (get-class native-base "Left"))
+(def Right     (get-class native-base "Right"))
+(def Tab       (get-class native-base "Tab"))
+(def Tabs      (get-class native-base "Tabs"))
+(def Text      (get-class native-base "Text"))
+(def Title     (get-class native-base "Title"))
+----
+
+==== ReactNavigation
+
+Components for page navigation: hierarchy, tabs, and drawers. Widely recommended as superior to the tab support in NativeBase.
+
+CAUTION: :warning: I've not yet installed this library.
+
+.References:
+- https://reactnavigation.org
+- https://github.com/react-navigation/react-navigation
+- https://github.com/react-navigation/react-navigation/tree/master/examples/NavigationPlayground
+- https://expo.io/@react-navigation/NavigationPlayground
+
+
 
 == ClojureScript libraries and tools.
 
