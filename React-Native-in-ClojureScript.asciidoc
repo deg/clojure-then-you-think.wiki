@@ -1,5 +1,5 @@
 :toc:
-:toclevels: 2
+:toclevels: 3
 
 == Introduction
 
@@ -189,7 +189,7 @@ I don't know if Expo will continue to do everything I need in the future, but it
 
 ==== NativeBase
 
-https://nativebase.io[NativeBase] offers a starter set of React Native UI components for Android and iOS.
+https://nativebase.io[NativeBase] offers a starter set of React Native UI components for Android and iOS. It comes with extensive https://docs.nativebase.io[documentation].
 
 It includes most of the basic components needed to build an webpage-like app, including layout (headers, footers, animation, swipers,  cards, tabs, drawers, etc.); basic controls (buttons, checkboxes, lists, icons, textboxes, text input, etc.); and many others.
 
@@ -283,7 +283,16 @@ CAUTION: :warning: I've not yet installed this library.
 - https://github.com/react-navigation/react-navigation/tree/master/examples/NavigationPlayground
 - https://expo.io/@react-navigation/NavigationPlayground
 
+==== _date/calendar component_
 
+Neither React Native itself nor NativeBase includes a calendar widget. I plan to try one or more of the following:
+
+- https://github.com/wix/react-native-calendars
+- Any of https://www.npmjs.com/search?q=native+calendar
+
+==== _others_
+
+- Curated http://native.directory[directory] of components
 
 == ClojureScript libraries and tools.
 
