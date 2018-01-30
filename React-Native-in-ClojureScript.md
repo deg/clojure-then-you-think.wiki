@@ -99,6 +99,17 @@ It looks like Genymotion can be installed without first installing Android Studi
 
 ## Expo
 
+[Expo](https://expo.io) is a free and open source toolchain built around React Native.
+
+Expo augments React Native with support for systems devices such as the camera, contacts and local storage; UI components like icons and blur views; and services including asset management, push notification, and deployment.
+
+I don't know if Expo will continue to do everything I need in the future, but it definitely eased my entry into CLJS React Native development.
+
+### Expo resources
+
+- Source: https://github.com/expo/expo
+- Slack channel: https://expo-developers.slack.com
+
 ## React Native libraries
 
 # ClojureScript libraries and tools.
