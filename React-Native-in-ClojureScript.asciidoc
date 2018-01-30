@@ -302,7 +302,13 @@ to re-natal], with step-by-step installation instructions for Ubuntu
 Linux. This guide is now more than a year old, and perhaps slightly
 dated.
 
-[[section]]
+=== Expo-cljs-template
+
+https://github.com/seantempesta/expo-cljs-template[Expo-cljs-template] integrates a CLJS base template with the usual Figwheel and re-base or Om Next, and also Expo, for a smooth, out-of-the-box ClojureScript React Native project start.
+
+It requires that you install Expo and Yarn, and then everything just works.
+
+Note: I see no reason not to use this template. But, if want a more bare bones approach, see Expo's https://docs.expo.io/versions/latest/guides/using-clojurescript.html[Using ClojureScript] page.
 
 == Resources and examples
 
