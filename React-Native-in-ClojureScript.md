@@ -85,6 +85,14 @@ It looks like Genymotion can be installed without first installing Android Studi
 
 # JavaScript tools
 
+## Node
+
+## NPM
+
+## Yarn
+
+
+
 # React
 
 # React Native
@@ -99,7 +107,9 @@ Most ClojureScript developers of React Native applications start from one of two
 
 ## Re-Natal
 
-[Re-Natal](https://github.com/drapanjanas/re-natal) is a command-line utility that automates setting up a CLJS React Native app with Reagent + re-frame, Om.Next or Rum. Gadfly (Mathew Jaoudi) has written an brilliant [introduction](https://gadfly361.github.io/gadfly-blog/posts-output/2016-11-13-clean-install-of-ubuntu-to-re-natal/) to re-natal, with step-by-step installation instructions for Ubuntu Linux. This guide is now more than a year old, and perhaps slightly dated.
+[Re-Natal](https://github.com/drapanjanas/re-natal) is a command-line utility that automates setting up a CLJS React Native app with Reagent + re-frame, Om.Next or Rum.
+
+Gadfly (Mathew Jaoudi) has written a brilliant [introduction to re-natal](https://gadfly361.github.io/gadfly-blog/posts-output/2016-11-13-clean-install-of-ubuntu-to-re-natal/), with step-by-step installation instructions for Ubuntu Linux. This guide is now more than a year old, and perhaps slightly dated.
 
 ## 
 
