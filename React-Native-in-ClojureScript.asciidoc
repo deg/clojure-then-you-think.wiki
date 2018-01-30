@@ -11,8 +11,8 @@ development.
 
 Several fantastic libraries and tools have been written that make it
 straightforward to create React Native apps in ClojureScript. However,
-when I started down this path, I discovered that the documentation is
-still fragmented and the tool chains are still evolved. This article is
+when I started down this path last week, I discovered that the documentation is
+still fragmented and the tool chains are still evolving. This article is
 a work in progress; an attempt to capture what I've learned so far.
 
 It is almost, but not quite, a tutorial on how to setup a development
@@ -104,10 +104,7 @@ probably impractical to develop for iOS on a Linux or Windows machine.
 I know of two emulators for Android. Both run on all three significant
 development platforms (Windows, Mac, and Linux).
 
-NOTE: Neither of these emulators will run in a virtual machine.
-
-* Genymotion will not run at all.
-* (untested) Android Studio can be https://stackoverflow.com/questions/31243532/android-studio-running-on-vmware-virtual-machine-kvm-is-not-installed[made to run] but will be painfully slow.
+NOTE: Neither of these emulators will run in a virtual machine. Genymotion will not run at all. Android Studio (not tested by me) can be https://stackoverflow.com/questions/31243532/android-studio-running-on-vmware-virtual-machine-kvm-is-not-installed[made to run] but will be painfully slow.
 
 ===== Android Studio
 
@@ -174,8 +171,8 @@ and yarn.
 https://reactjs.org[React] is a JavaScript library, created by Facebook, for building user interface components. The key idea is that it creates a "shadow DOM". This plays very nicely in ClojureScript, where Clojure's immutable data structures allow for very efficient detection of parts of the tree that require redisplay.
 
 React is the base for React Native, and also for much current ClojureScript development. ClojureScript libraries
-https://github.com/reagent-project/reagent[reagent], https://github.com/Day8/re-frame[re-frame], https://github.com/omcljs/om[Om next], https://github.com/tonsky/rum[Rum], and others are all based on it. If
-you have not already drunk the React kool-aid, this article is probably not relevant for you.
+https://github.com/reagent-project/reagent[reagent], https://github.com/Day8/re-frame[re-frame], https://github.com/omcljs/om[Om next], https://github.com/tonsky/rum[Rum], and others are all based on it. (If
+you have not already drunk the React kool-aid, this entire article is probably not relevant for you).
 
 == React Native
 
@@ -191,7 +188,7 @@ I don't know if Expo will continue to do everything I need in the future, but it
 
 Installation: 
 
-Expo offers both a GUI (called the XDE) and a command line (CLI) experience. I'm using CLI.
+Expo offers both a GUI (called the XDE) and a command line experience, `exp`. I'm using exp.
 
 NOTE: I did not find it very easy to find the instructions for installing the CLI (`exp`). They are at the very end of Expo's instructions for https://docs.expo.io/versions/latest/guides/genymotion.html[Genymotion integration], where they discuss ensuring that both tools use the same version of adb.  In short, run `npm install -g exp`. Then (for the adb issue) run `exp path` to save your path for the XDE.
 
