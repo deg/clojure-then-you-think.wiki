@@ -1,5 +1,5 @@
 :toc:
-:toclevels: 5
+:toclevels: 2
 
 == Introduction
 
@@ -162,31 +162,23 @@ and yarn._
 
 == React
 
-https://reactjs.org[React] is a JavaScript library for building user
-interface components. It is the base for React Native, and also for much
-current ClojureScript development. ClojureScript libraries
-https://github.com/reagent-project/reagent[reagent],
-https://github.com/Day8/re-frame[re-frame],
-https://github.com/omcljs/om[Om next],
-https://github.com/tonsky/rum[Rum], and others are all based on it. If
-you have not already drunk the React kool-aid, this article is probably
-not relevant for you.
+https://reactjs.org[React] is a JavaScript library, created by Facebook, for building user interface components. The key idea is that it creates a "shadow DOM". This plays very nicely in ClojureScript, where Clojure's immutable data structures allow for very efficient detection of parts of the tree that require redisplay.
+
+React is the base for React Native, and also for much current ClojureScript development. ClojureScript libraries
+https://github.com/reagent-project/reagent[reagent], https://github.com/Day8/re-frame[re-frame], https://github.com/omcljs/om[Om next], https://github.com/tonsky/rum[Rum], and others are all based on it. If
+you have not already drunk the React kool-aid, this article is probably not relevant for you.
 
 == React Native
 
+https://facebook.github.io/react-native/[React Native] is a JavaScript framework, also created by Facebook, that lets you create native mobile applications in JavaScript. The key idea is that the framework wraps native functionality in a JavaScript API.
+
 === Expo
 
-https://expo.io[Expo] is a free and open source toolchain built around
-React Native.
+https://expo.io[Expo] is a free and open source toolchain built around React Native.
 
-Expo augments React Native with support for systems devices such as the
-camera, contacts and local storage; UI components like icons and blur
-views; and services including asset management, push notification, and
-deployment.
+Expo augments React Native with support for systems devices such as the camera, contacts and local storage; UI components like icons and blur views; and services including asset management, push notification, and deployment.
 
-I don't know if Expo will continue to do everything I need in the
-future, but it definitely eased my entry into CLJS React Native
-development.
+I don't know if Expo will continue to do everything I need in the future, but it definitely eased my entry into CLJS React Native development.
 
 ==== Expo resources
 
@@ -194,6 +186,18 @@ development.
 * Slack channel: https://expo-developers.slack.com
 
 === React Native libraries
+
+==== NativeBase
+
+https://nativebase.io[NativeBase] offers a starter set of React Native UI components for Android and iOS.
+
+It includes most of the basic components needed to build an webpage-like app, including layout (headers, footers, animation, swipers,  cards, tabs, drawers, etc.); basic controls (buttons, checkboxes, lists, icons, textboxes, text input, etc.); and many others.
+
+CAUTION: This was the first (and, so far, only) library that I installed into my app. I'm still not certain of the process. The following documents everything I did, though many of the steps were certainly extraneous.
+
+
+
+- 
 
 == ClojureScript libraries and tools.
 
