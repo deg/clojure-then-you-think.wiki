@@ -76,58 +76,35 @@ iOS is Apple's mobile operating system for iPhones and iPads.
 
 === Software emulators/simulators
 
-Android development use emulators; iOS uses simulators. The difference
-is mostly just semantic, but there are some
+Android development use emulators; iOS uses simulators. The difference is mostly just semantic, but there are some
 https://stackoverflow.com/questions/4544588/difference-between-iphone-simulator-and-android-emulator[key
-differences]. At the risk of offending some purists, I will mostly use
-the term emulator in this article.
+differences]. At the risk of offending some purists, I will mostly use the term emulator in this article.
 
-When you are developing a CLJS React Native app, you can test on either
-the mobile hardware or on an emulator. For best accuracy, hardware
-testing is recommended, especially in final pre-release testing. On
-Android, indeed, you must test on multiple devices to ensure that your
-application will work for most users.
+When you are developing a CLJS React Native app, you can test on either the mobile hardware or on an emulator. For best accuracy, hardware testing is recommended, especially in final pre-release testing. On Android, indeed, you must test on multiple devices to ensure that your application will work for most users.
 
-However, hardware development/testing is more cumbersome, and sometimes
-slower, than emulators. So, most of the time, you will first deploy to
-an emulator running on your development machine.
+However, hardware development/testing is more cumbersome, and sometimes slower, than emulators. So, most of the time, you will first deploy to an emulator running on your development machine.
 
 ==== iOS
 
-The iOS simulator runs only on Apple computers. (I have seen rumors of
-techniques that allow some degree of emulation on Windows or Linux
-computers, but I don't know enough to say if this path is useful). It is
-probably impractical to develop for iOS on a Linux or Windows machine.
+The iOS simulator runs only on Apple computers. (I have seen rumors of techniques that allow some degree of emulation on Windows or Linux computers, but I don't know enough to say if this path is useful). It is probably impractical to develop for iOS on a Linux or Windows machine.
 
 ==== Android
 
-I know of two emulators for Android. Both run on all three significant
-development platforms (Windows, Mac, and Linux).
+I know of two emulators for Android. Both run on all three significant development platforms (Windows, Mac, and Linux).
 
 NOTE: Neither of these emulators will run in a virtual machine. Genymotion will not run at all. Android Studio (not tested by me) can be https://stackoverflow.com/questions/31243532/android-studio-running-on-vmware-virtual-machine-kvm-is-not-installed[made to run] but will be painfully slow.
 
 ===== Android Studio
 
-https://developer.android.com/studio/index.html[Android Studio] is
-Google's official development tool. It bundles the Studio itself (an IDE
-built on IntelliJ), the SDKs for each Android version, and a set of
-Android emulators.
+https://developer.android.com/studio/index.html[Android Studio] is Google's official development tool. It bundles the Studio itself (an IDE built on IntelliJ), the SDKs for each Android version, and a set of Android emulators.
 
 ===== Genymotion
 
-https://www.genymotion.com[Genymotion Desktop] is a commercial
-replacement for Google's emulators. It is free
-https://www.genymotion.com/pricing-and-licensing/[only] for personal
-use. I am currently using the free tier while I play and explore. I have
-not used Google's recent tools, so I don't know exactly what advantages
-are offered by Genymotion. They don't have a comparison sheet, but did
-direct me to these lists of
-https://www.genymotion.com/desktop/[highlights] and
+https://www.genymotion.com[Genymotion Desktop] is a commercial replacement for Google's emulators. It is free
+https://www.genymotion.com/pricing-and-licensing/[only] for personal use. I am currently using the free tier while I play and explore. I have not used Google's recent tools, so I don't know exactly what advantages are offered by Genymotion. They don't have a comparison sheet, but did direct me to these lists of https://www.genymotion.com/desktop/[highlights] and
 https://docs.genymotion.com/Content/03_Virtual_Devices/Virtual_Devices.htm[features].
 
-It looks like Genymotion can be installed without first installing
-Android Studio. However, I installed Android Studio first. This required
-some minor fixups when I installed Expo (see below).
+It looks like Genymotion can be installed without first installing Android Studio. However, I installed Android Studio first. This required some minor fixups when I installed Expo (see below).
 
 ====== Genymotion tips
 - To bring up the developer menu: shake the device or type C-m on the Android emulator or Cmd-d on the iOS simulator. 
@@ -135,15 +112,11 @@ some minor fixups when I installed Expo (see below).
 
 == JavaScript tools
 
-
 === Node.js
 
-https://nodejs.org/[node.js] is a JavaScript runtime platform that runs
-directly on computers, rather than in a browser. It has evolved into a
-rich ecosystem with thousands of libraries and many development tools.
+https://nodejs.org/[node.js] is a JavaScript runtime platform that runs directly on computers, rather than in a browser. It has evolved into a rich ecosystem with thousands of libraries and many development tools.
 
-It is important for us as the platform that hosts most of the
-development tools we will need.
+It is important for us as the platform that hosts most of the development tools we will need.
 
 === npm
 
@@ -151,20 +124,11 @@ https://www.npmjs.com[npm] is the primary package manager for node.js.
 
 === Yarn
 
-https://yarnpkg.com/en/[Yarn] is a relatively new package manager and
-competitor to npm, which shares its backend of libraries. This early
-https://code.facebook.com/posts/1840075619545360[article] explains the
-rationale for it.
+https://yarnpkg.com/en/[Yarn] is a relatively new package manager and competitor to npm, which shares its backend of libraries. This early https://code.facebook.com/posts/1840075619545360[article] explains the rationale for it.
 
-Yarn is claimed to be superior to npm, but probably not in ways that
-really matter for the small-scale ways it will be used in my
-ClojureScript tool chain. The more important issue is that some relevant
-tutorials suggest using npm, while others use Yarn. As we bring together
-a set of disparate tools, just be aware that npm and yarn both do about
-the same thing, and may occasionally step on each other's toes.
+Yarn is claimed to be superior to npm, but probably not in ways that really matter for the small-scale ways it will be used in my ClojureScript tool chain. The more important issue is that some relevant tutorials suggest using npm, while others use Yarn. As we bring together a set of disparate tools, just be aware that npm and yarn both do about the same thing, and may occasionally step on each other's toes.
 
-CAUTION: :warning: I'm handwaving here. I don't really understand the pros and cons of npm
-and yarn.
+CAUTION: :warning: I'm handwaving here. I don't really understand the pros and cons of npm and yarn.
 
 == React
 
@@ -177,6 +141,8 @@ you have not already drunk the React kool-aid, this entire article is probably n
 == React Native
 
 https://facebook.github.io/react-native/[React Native] is a JavaScript framework, also created by Facebook, that lets you create native mobile applications in JavaScript. The key idea is that the framework wraps native functionality in a JavaScript API.
+
+Its https://facebook.github.io/react-native/docs/getting-started.html[documentation starts here].
 
 === Expo
 
@@ -350,12 +316,10 @@ Note: I see no reason not to use this template. But, if want a more bare bones a
 == Resources and examples
 
 * https://clojurians.slack.com/messages/C0E1SN0NM/[cljsrn slack channel]
-* http://cljsrn.org[cljsrn.org] is a compilation of resources for React
-Native in CLJS. Parts of are a bit dated, but the authors are doing a
-good job of keeping it up to date.
+* http://cljsrn.org[cljsrn.org] is a compilation of resources for React Native in CLJS. Parts of are a bit dated, but the authors are doing a good job of keeping it up to date.
 * Useful and/or interesting articles:
   ** Vikor Eriksson's https://www.youtube.com/watch?v=6IYm34nDL64[Native Mobile Apps with ClojureScript] video from Clojutre 2016 (Sept 2016).
   ** Tienson Qins's https://medium.com/@tiensonqin/why-exponent-on-react-native-especially-for-clojurescript-9bb1417c0c65[Why Exponent on React Native, especially for Clojurescript] post from November 2016.
   ** Frankie Sardo's https://juxt.pro/blog/posts/native.html[Writing ClojureScript Native Apps is Easy] post from April 
 2017.
-  ** A large project, https://github.com/status-im/status-react[status-im] that uses React Native in ClojureScript
+  ** A large project, https://github.com/status-im/status-react[status-im] that uses React Native in ClojureScript.
