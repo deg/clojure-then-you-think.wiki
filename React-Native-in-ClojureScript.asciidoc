@@ -144,6 +144,8 @@ https://facebook.github.io/react-native/[React Native] is a JavaScript framework
 
 Its https://facebook.github.io/react-native/docs/getting-started.html[documentation starts here].
 
+A nice https://medium.com/reactnativeacademy/10-things-you-should-know-about-react-native-7a970d0e5593[article] from 2016 by Dotan Nahum, that explains the usefulness of React Native relative to traditional mobile app development.
+
 === Expo
 
 https://expo.io[Expo] is a free and open source toolchain built around React Native.
@@ -265,7 +267,7 @@ CAUTION: :warning: This was the first (and, so far, only) library that I install
 (def Title     (get-class native-base "Title"))
 ----
 
-==== ReactNavigation
+==== React Navigation
 
 Components for page navigation: hierarchy, tabs, and drawers. Widely recommended as superior to the tab support in NativeBase.
 
@@ -287,6 +289,29 @@ Neither React Native itself nor NativeBase includes a calendar widget. I plan to
 ==== _others_
 
 - Curated http://native.directory[directory] of components
+
+=== Debugging React Native Apps
+
+Debugging React Native Apps is still clumsy, and the extra complexity added by ClojureScript does not help.
+
+In the event of a crash, stack traces are almost useless. They usually show only the React Native tooling, with few if any stack frames related to your code.
+
+It is possible (see below) to view the React Native component tree, but the structure is very complex. I created a tabbed app with a simple form, and counted over forty levels of nesting before I reached the Text or Input components in my form.
+
+==== Debug setup
+
+Install and launch React Tools:
+```
+npm install -g react-devtools
+react-devtools
+```
+
+In the emulator (I've tested only in Genymotion), type C-m to bring up the menu. From there, you can click `Debug JS Remotely` and `Toggle Inspector`
+
+==== Debugging references
+
+- 2016 https://medium.com/reactnativeacademy/debugging-react-native-applications-6bff3f28c375[article] summarizing React Native debugging, plus some monitoring and profiling tools built by the author.
+
 
 == ClojureScript libraries and tools.
 
