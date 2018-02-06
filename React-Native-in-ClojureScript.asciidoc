@@ -164,6 +164,8 @@ With an app created with Expo-cljs-template (see below), my development-time too
 
 TIP: You will probably need to change one of Expo's settings. In your projects `.expo/settings.json`, change "hostType" to "lan".
 
+To publish the app, for both Android and iOS, `exp publish`.
+
 ==== Expo resources
 
 * https://docs.expo.io/versions/latest/index.html[Documentation].
