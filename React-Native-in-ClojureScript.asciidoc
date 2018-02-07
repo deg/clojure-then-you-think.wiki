@@ -20,6 +20,8 @@ environment for this. Since the ground is still shifting, and I'm still
 learning, this is just the next best thing -- a description of the tools
 and links to other documents that explain each area.
 
+What I've learned is also reflected in https://github.com/deg/receipts-native[receipts-native], a toy project in which I tried out these ideas.
+
 === My perspective
 
 * My main computer is a Linux desktop, and my mobile devices are mostly
