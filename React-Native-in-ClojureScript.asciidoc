@@ -361,3 +361,4 @@ _These need to be merged into the main flow of this doc._
 
 * When Figwheel fails to refresh after a crash, toggle `Enable Hot Reloading`.  (or, maybe, better, `Reload`?)
 * Fill in notes about two calendar controls (mention `default`, `moment`, `ref`)
+* Deployment: `lein prod-build && exp publish`
