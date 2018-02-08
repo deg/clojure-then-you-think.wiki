@@ -354,3 +354,10 @@ Note: I see no reason not to use this template. But, if want a more bare bones a
   ** Frankie Sardo's https://juxt.pro/blog/posts/native.html[Writing ClojureScript Native Apps is Easy] post from April 
 2017.
   ** A large project, https://github.com/status-im/status-react[status-im] that uses React Native in ClojureScript.
+
+== Unmerged tips
+
+_These need to be merged into the main flow of this doc._
+
+* When Figwheel fails to refresh after a crash, toggle `Enable Hot Reloading`.  (or, maybe, better, `Reload`?)
+* Fill in notes about two calendar controls (mention `default`, `moment`, `ref`)
