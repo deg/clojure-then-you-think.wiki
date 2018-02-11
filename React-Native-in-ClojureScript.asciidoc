@@ -1,5 +1,21 @@
 :toc:
+:toc-placement!:
+
+ifdef::env-github[]
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+
+= Editing React Native in ClojureScript
+
+Started January 2018, by David Goldfarb <deg@degel.com>
+
 :toclevels: 3
+toc::[]
 
 == Introduction
 
@@ -110,7 +126,9 @@ It looks like Genymotion can be installed without first installing Android Studi
 
 ====== Genymotion tips
 - To bring up the developer menu: shake the device or type C-m on the Android emulator or Cmd-d on the iOS simulator. 
-- If you are running with Figwheel, then you probably want to disable `Live Reload` and `Hot Reloading` from the developer menu.  CAUTION: :warning: This tip appears in multiple tutorials and is almost certainly correct. But, I've seen situations where turning them off seems to prevent some updates. I'm not sure about this.
+- If you are running with Figwheel, then you probably want to disable `Live Reload` and `Hot Reloading` from the developer menu.
+
+CAUTION: This tip appears in multiple tutorials and is almost certainly correct. But, I've seen situations where turning them off seems to prevent some updates. I'm not sure about this.
 
 == JavaScript tools
 
@@ -130,7 +148,7 @@ https://yarnpkg.com/en/[Yarn] is a relatively new package manager and competitor
 
 Yarn is claimed to be superior to npm, but probably not in ways that really matter for the small-scale ways it will be used in my ClojureScript tool chain. The more important issue is that some relevant tutorials suggest using npm, while others use Yarn. As we bring together a set of disparate tools, just be aware that npm and yarn both do about the same thing, and may occasionally step on each other's toes.
 
-CAUTION: :warning: I'm handwaving here. I don't really understand the pros and cons of npm and yarn.
+CAUTION: I'm handwaving here. I don't really understand the pros and cons of npm and yarn.
 
 == React
 
@@ -193,7 +211,7 @@ It includes most of the basic components needed to build an webpage-like app, in
 
 (This https://github.com/search?l=Clojure&q=require+native-base&type=Code&utf8=✓code[GitHub search] finds several projects that use NativeBase in ClojureScript).
 
-CAUTION: :warning: This was the first (and, so far, only) library that I installed into my app. I'm still not certain of the process. The following documents everything I did, starting with creating a new project. Many of the steps were certainly extraneous; I will clean this up after I install some more libraries.
+CAUTION: This was the first (and, so far, only) library that I installed into my app. I'm still not certain of the process. The following documents everything I did, starting with creating a new project. Many of the steps were certainly extraneous; I will clean this up after I install some more libraries.
 
 - Created a new project, with `lein new expo-cljs-template my-project` (see below)
 - Ran the project to ensure all was copacetic. (Started two terminal session. In one: `lein figwheel`; in the other: `exp start --android`
@@ -275,7 +293,7 @@ CAUTION: :warning: This was the first (and, so far, only) library that I install
 
 Components for page navigation: hierarchy, tabs, and drawers. Widely recommended as superior to the tab support in NativeBase.
 
-CAUTION: :warning: I've not yet installed this library.
+CAUTION: I've not yet installed this library.
 
 .References:
 - https://reactnavigation.org
@@ -359,6 +377,6 @@ Note: I see no reason not to use this template. But, if want a more bare bones a
 
 _These need to be merged into the main flow of this doc._
 
-* When Figwheel fails to refresh after a crash, toggle `Enable Hot Reloading`.  (or, maybe, better, `Reload`?)
+* When Figwheel fails to refresh after a crash, `Reload`
 * Fill in notes about two calendar controls (mention `default`, `moment`, `ref`)
 * Deployment: `lein prod-build && exp publish`
