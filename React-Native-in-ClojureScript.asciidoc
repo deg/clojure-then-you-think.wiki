@@ -372,6 +372,7 @@ Note: I see no reason not to use this template. But, if want a more bare bones a
   ** Frankie Sardo's https://juxt.pro/blog/posts/native.html[Writing ClojureScript Native Apps is Easy] post from April 
 2017.
   ** A large project, https://github.com/status-im/status-react[status-im] that uses React Native in ClojureScript.
+  ** The https://github.com/decker405/figwheel-react-native[first effort to integrate Figwheel into React Native development]. From 2015.
 
 == Unmerged tips
 
