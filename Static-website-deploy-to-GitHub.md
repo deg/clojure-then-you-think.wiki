@@ -9,14 +9,14 @@ For this kind of project, a very easy deployment technique is to create a [GitHu
 ### GitHub configuration
 
 GitHub's detailed instructions are on that page, but the steps are really amazingly simple:
+- Deploy your compiled project to the gh-pages branch of your project. (see below!)
 - On GitHub, go into your projects Settings|Options.
 - Turn on _GitHub Pages_ (near the bottom of the options pages).
-- Deploy your compiled project to the gh-pages branch of your project. (see below!)
 - Your project will now be available at http://_YOUR-GITHUB-ID_.github.io/_YOUR-GITHUB-REPOSITORY_
 - Optionally setup a custom domain
   - Add your new URL as the custom domain in the options
   - At your DNS provider, add a CNAME record pointing _YOUR-GITHUB-ID_.github.io. Important: do _not_ include the repository name here. (A CNAME must point to a host, not a URL).
-  - Add a file named CNAME at the root of your deployed project, containing just the URL
+  - Add a file named CNAME at the root of your deployed project, containing just the URL (Note: this step is done for you automatically by my Clojure deployment scripts, below)
 
 ### Clojure deployment
 
