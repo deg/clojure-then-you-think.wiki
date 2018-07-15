@@ -16,4 +16,5 @@
 - Best way to start a new ClojureScript project
 - Using the Emacs/Cider workflow
 - re-frame DB diamond
+- Testing cljs
 
