@@ -12,4 +12,8 @@
 - [[React Native in ClojureScript]] - Tools, techniques, and libraries for using React Native to create native mobile apps in ClojureScript.
 
 
+# Future ideas (suggestions welcome)
+- Best way to start a new ClojureScript project
+- Using the Emacs/Cider workflow
+
 
