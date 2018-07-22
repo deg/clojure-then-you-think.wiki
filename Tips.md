@@ -17,4 +17,5 @@
 - Using the Emacs/Cider workflow
 - re-frame DB diamond
 - Testing cljs
+- Grid, Flex and CSS5 as a simple CSS framework
 
