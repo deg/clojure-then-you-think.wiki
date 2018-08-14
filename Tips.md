@@ -18,4 +18,5 @@
 - re-frame DB diamond
 - Testing cljs
 - Grid, Flex and CSS5 as a simple CSS framework
+- "__dont-run-on-figwheel-reload" hack (see quoth project for best example)
 
