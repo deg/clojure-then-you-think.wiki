@@ -14,7 +14,7 @@ multiple projects.
 ## The problem
 
 The Clojure ecosystem strongly encourages us to write single-purpose
-libraries, rather than monolithic framemworks. This means that if you are
+libraries, rather than monolithic frameworks. This means that if you are
 working on a project of any real size, you should probably split sections
 off into their own libraries.
 
